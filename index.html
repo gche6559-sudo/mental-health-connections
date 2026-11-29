@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Mental Health Connections helps people and families find mental health care and support in North Carolina and South Carolina.">
+<title>Mental Health Connections | NC & SC</title>
+<style>
+:root{--sage:#607b68;--sage-dark:#405b49;--sage-light:#e7eee7;--cream:#fbf8f0;--ink:#29352e;--muted:#66736a;--white:#fff;--line:#e4e8df}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header{background:var(--white);border-bottom:1px solid var(--line)}.wrap{width:min(1100px,92%);margin:auto}
+nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 0}.brand{font-weight:750;color:var(--sage-dark);font-size:1.1rem;text-decoration:none}.navlinks{display:flex;gap:20px;flex-wrap:wrap}.navlinks a{color:var(--muted);text-decoration:none;font-size:.94rem}
+.hero{padding:72px 0 58px;text-align:center;background:linear-gradient(180deg,#f2f5ed 0%,var(--cream) 100%)}
+.eyebrow{letter-spacing:.13em;text-transform:uppercase;color:var(--sage);font-weight:700;font-size:.78rem}
+h1{font-family:Georgia,serif;font-size:clamp(2.5rem,6vw,4.3rem);line-height:1.08;color:var(--sage-dark);margin:12px 0}
+.tagline{font-family:Georgia,serif;font-size:1.25rem;color:#52695a;margin:12px 0 18px}
+.intro{max-width:720px;margin:0 auto;color:var(--muted);font-size:1.08rem}
+section{padding:48px 0}.section-title{text-align:center;font-family:Georgia,serif;font-size:2rem;color:var(--sage-dark);margin:0 0 10px}.section-intro{text-align:center;color:var(--muted);max-width:680px;margin:0 auto 28px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 5px 18px #344c3910}.card .symbol{font-size:1.7rem}.card h3{font-family:Georgia,serif;color:var(--sage-dark);font-size:1.35rem;margin:10px 0 8px}.card p{color:var(--muted);margin:0}
+.panel{background:var(--sage-light);border-radius:20px;padding:30px}.panel h2{font-family:Georgia,serif;color:var(--sage-dark);margin-top:0}
+.controls{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0}select,input{font:inherit;padding:12px 14px;border:1px solid #cbd6ca;border-radius:10px;background:white;color:var(--ink);min-width:220px}
+.categories{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}.chip{background:white;border:1px solid #d9e2d8;border-radius:999px;padding:8px 14px;color:var(--sage-dark);font-size:.92rem}
+.note{font-size:.92rem;color:var(--muted);text-align:center;margin-top:18px}
+.crisis{border-left:4px solid #b77b54;background:#fff8ef;padding:18px 20px;border-radius:8px;margin-top:25px}.crisis strong{color:#80502f}
+footer{background:#edf1e9;padding:30px 0;color:var(--muted);font-size:.9rem}footer a{color:var(--sage-dark)}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.hero{padding:52px 0 42px}.navlinks{gap:12px}.panel{padding:22px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">Mental Health Connections</a>
+<div class="navlinks"><a href="#directory">Find Resources</a><a href="#about">About</a><a href="#safety">Crisis Support</a></div>
+</nav></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">North Carolina &amp; South Carolina</div>
+<h1>Mental Health Connections</h1>
+<p class="tagline">Finding care. Sharing experiences. Connecting people.</p>
+<p class="intro">A welcoming resource for individuals and families navigating mental health care in North Carolina and South Carolina.</p>
+</div></section>
+<section><div class="wrap">
+<h2 class="section-title">How can we help you today?</h2>
+<p class="section-intro">Whether you're looking for care, reflecting on care you've received, or supporting someone you love, there's a place to start here.</p>
+<div class="grid">
+<article class="card"><div class="symbol" aria-hidden="true">🌿</div><h3>I'm Looking for Help</h3><p>Explore treatment options, mental health services, and support resources in your community.</p></article>
+<article class="card"><div class="symbol" aria-hidden="true">💬</div><h3>I've Received Care</h3><p>Share your experience and help others make more informed decisions about seeking care.</p></article>
+<article class="card"><div class="symbol" aria-hidden="true">🤝</div><h3>I'm Supporting Someone</h3><p>Find information and resources for families, friends, and caregivers.</p></article>
+</div>
+</div></section>
+<section id="directory"><div class="wrap"><div class="panel">
+<h2 class="section-title">Explore mental health resources</h2>
+<p class="section-intro">Start by choosing a state and the kind of support you're looking for.</p>
+<div class="controls">
+<label><span class="sr-only">Choose a state</span><select aria-label="Choose a state"><option value="">Choose a state</option><option>North Carolina</option><option>South Carolina</option></select></label>
+<label><span class="sr-only">Choose a service</span><select aria-label="Choose a service"><option value="">All types of care</option><option>Inpatient / Psychiatric Hospitals</option><option>Residential Treatment</option><option>Partial Hospitalization (PHP)</option><option>Intensive Outpatient (IOP)</option><option>Outpatient Therapy &amp; Psychiatry</option><option>Eating Disorder Care</option><option>Trauma, Grief &amp; DBT</option><option>Crisis &amp; Community Support</option><option>Spanish-Language Resources</option><option>Patient Rights &amp; Advocacy</option></select></label>
+</div>
+<div class="categories"><span class="chip">Inpatient care</span><span class="chip">Residential</span><span class="chip">PHP &amp; IOP</span><span class="chip">Outpatient</span><span class="chip">Eating disorder care</span><span class="chip">Trauma &amp; grief</span><span class="chip">Spanish-language resources</span></div>
+<p class="note">The directory is being developed. Listings will be added as they are reviewed.</p>
+</div></div></section>
+<section id="about"><div class="wrap">
+<h2 class="section-title">A more connected way to find care</h2>
+<p class="section-intro">Mental Health Connections is being built to make mental health resources easier to discover and experiences easier to learn from. Our goal is to support informed choices, respectful sharing, and stronger connections across North Carolina and South Carolina.</p>
+</div></section>
+<section id="safety"><div class="wrap"><div class="crisis"><strong>Need immediate support?</strong><br>If you or someone else is in immediate danger, call 911 or go to the nearest emergency department. In the U.S., call or text 988 for the Suicide &amp; Crisis Lifeline.</div></div></section>
+</main>
+<footer><div class="wrap"><strong>Mental Health Connections</strong> · North Carolina &amp; South Carolina<br><span>This site is an informational resource in development and is not a substitute for professional medical advice or emergency services. Reviews and directory submissions are not yet enabled.</span></div></footer>
+</body></html>
